@@ -65,7 +65,7 @@ Toyota **Layout A** is confirmed ([`MOTOR_DIAGNOSIS.md`](MOTOR_DIAGNOSIS.md#a5-c
 ## 4. Mechanical and PWM Tuning
 
 1. **Free-Run RPM Check:** Run the motor at `12 V` unloaded (no arm attached) and count output shaft rotations in `10 s` to determine free-run RPM.
-2. **Arm & Counterweight Tuning:** With the `100 cm` arm and counterweight mounted, tune `PWM_MIN`, `PWM_CRUISE`, and `PWM_CREEP` for a **`3–5 s`, `90°` stroke**.
+2. **Arm Tuning *(and Optional Counterweight)*:** With the `100 cm` arm mounted (plus optional counterweight and support bearing if needed for the arm's weight, length, and material), tune `PWM_MIN`, `PWM_CRUISE`, and `PWM_CREEP` for a **`3–5 s`, `90°` stroke**.
    - Measure **both open and close directions**, as reverse brush timing can produce slightly different speed/torque ([`MOTOR_DIAGNOSIS.md`](MOTOR_DIAGNOSIS.md#a7-consequences-for-this-project)).
    - If even `PWM_MIN` turns the arm faster than $\approx 2\text{ s}$, add a `4–6:1` chain or belt reduction (relocating limit switches to the arm shaft).
 3. **Current Measurement:** Measure normal running current and peak inrush/stall current with a clamp meter; retain the `15 A` main supply fuse.

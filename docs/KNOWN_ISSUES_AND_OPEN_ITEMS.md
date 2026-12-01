@@ -26,7 +26,7 @@
 | `3` | Perform the **`5 A` fused bench test** on terminals `1, 4, 5` (verify moulded numbers & colours) and confirm housing part number (`85110-48080` vs `85110-48070`) | [`MOTOR_DIAGNOSIS.md`](MOTOR_DIAGNOSIS.md), [`COMMISSIONING_AND_TESTING.md`](COMMISSIONING_AND_TESTING.md#3-checking-the-wiper-motor-before-connecting-to-the-bts7960) |
 | `4` | Measure motor **free-run RPM, running current, peak current**, and forward/reverse symmetry; tune `PWM_MIN`, `PWM_CRUISE`, `PWM_CREEP` | [`COMMISSIONING_AND_TESTING.md`](COMMISSIONING_AND_TESTING.md#4-mechanical-and-pwm-tuning) |
 | `5` | Select, install, and bench-verify **obstruction sensor** and confirm active output polarity (`OBSTRUCT_ACTIVE_LEVEL`) | [`WIRING.md`](WIRING.md#6-obstruction-sensor-a0) |
-| `6` | Measure **ACP thickness and actual arm mass**; size rear **counterweight** | [`DESIGN_METHODOLOGY.md`](DESIGN_METHODOLOGY.md#3-mechanical-design-notes) |
+| `6` | Measure **ACP thickness and actual arm mass**; confirm whether optional **counterweight** and **support bearing** are needed based on the weight, length, and nature of the barrier material | [`DESIGN_METHODOLOGY.md`](DESIGN_METHODOLOGY.md#3-mechanical-design-notes) |
 | `7` | Decide mechanical drive arrangement (direct crank, 4-bar linkage, or `4–6:1` chain/belt reduction) | [`DESIGN_METHODOLOGY.md`](DESIGN_METHODOLOGY.md#3-mechanical-design-notes) |
 | `8` | Confirm battery charging / UPS, low-voltage cutoff, and physical manual arm release (battery confirmed as `12 V 7Ah` SLA) | [`BILL_OF_MATERIALS.md`](BILL_OF_MATERIALS.md) |
 | `9` | Verify all `5 V`-rail hardware (**Nano, RC522, LEDs, buzzer, sensors**) survived the earlier LM2596 overvoltage incident | [`CHANGELOG.md`](CHANGELOG.md#incident-bts7960-module-damaged) |

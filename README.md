@@ -50,6 +50,7 @@ flowchart LR
 
 * **Power Path:** Protected 12 V battery supply (`15 A` fuse, reverse-polarity protection, `SMBJ15A` TVS) feeds the BTS7960 motor bus (`B+`/`B-` with `1000 µF / 25 V` decoupling) and the LM2596 buck converter (`5.0 V` logic rail). An `AMS1117-3.3` regulator steps `5 V` down to `3.3 V` for the RC522.
 * **Signal Path:** The Nano communicates with the RC522 over hardware SPI through `1 kΩ / 2 kΩ` resistive dividers on `5 V -> 3.3 V` inputs, controls BTS7960 `RPWM`/`LPWM`/`R_EN`/`L_EN` (each with `10 kΩ` pull-downs), reads two NC limit switches (`INPUT_PULLUP` + `100 nF` noise caps) and an NC obstruction sensor, and drives status LEDs and a `2N2222`-switched buzzer.
+* **Mechanical Path:** The wiper motor's self-locking worm gearbox drives the `100 cm` ACP arm directly or via linkage; a counterweight and external support bearing are **optional** depending on the weight, length, and nature of the barrier material (see [`DESIGN_METHODOLOGY.md`](docs/DESIGN_METHODOLOGY.md)).
 
 ---
 

@@ -41,8 +41,8 @@ Confirm which items below have actually been fitted to the physical build.
 | **Buzzer Transistor Stage** | `2N2222` NPN transistor + `1 kΩ` base resistor | Drive active buzzer without overloading `D8` | *Unquoted* |
 | **Obstruction Sensor** | IR beam or inductive loop with **NC (fail-safe)** output | Prevent arm from closing on people or vehicles | *Unquoted* |
 | **`5 V` Crowbar & Polyfuse** | `5.6 V` zener or `SMAJ5.0A` TVS across `5 V`/`GND` + `500 mA` series polyfuse | Overvoltage protection added after the BTS7960 incident ([`CHANGELOG.md`](CHANGELOG.md)) | *Unquoted* |
-| **Counterweight** | $\approx 0.5\text{ kg}\cdot\text{m}$ *(or matched to weighed arm)* | Balance arm moment so motor performs minimal static lifting | *Unquoted* |
-| **Support Bearing** | Pillow block (e.g., `UCP204`) or bicycle hub | Carry cantilevered radial/bending load off the wiper gearbox shaft | *Unquoted* |
+| **Counterweight *(OPTIONAL)*** | $\approx 0.5\text{ kg}\cdot\text{m}$ *(or matched to weighed arm; optional depending on weight, length & nature of barrier material)* | Balance arm moment so motor performs minimal static lifting when heavier/longer arms are used | *Unquoted* |
+| **Support Bearing *(OPTIONAL)*** | Pillow block (e.g., `UCP204`) or bicycle hub *(optional depending on weight, length & nature of barrier material)* | Carry cantilevered radial/bending load off the wiper gearbox shaft when needed | *Unquoted* |
 | **Mechanical Reduction *(OPTIONAL)*** | `4–6:1` chain or belt (bicycle chainring/cog or washing-machine pulleys) | Slow arm if PWM alone cannot achieve a `3–5 s` travel time | *Unquoted* |
 | **Motor Insulating Mounts** | Rubber or plastic bushings / non-conductive mounting plate | Keep motor case isolated from battery negative (`T5`/`E` bonded to case) | *Unquoted* |
 | **Signal & Power Wiring** | Jumper wires (M-F & F-F pack: `₦4,000`); `2.5 mm²` (`14 AWG`) heavy power wire (*unquoted*) | Signal harnesses (`0.5 mm²`/jumpers) + low-drop `12 V` motor/battery rails | `₦4,000` *(jumpers only)* |
