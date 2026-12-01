@@ -1,4 +1,4 @@
-# RFID Autonomous Barrier Gate (Hardware Rev 2 / Firmware v1.0)
+# Autonomous Barrier Gate with RFID Access Control
 
 [![Platform: Arduino Nano](https://img.shields.io/badge/Platform-Arduino%20Nano%20(ATmega328P)-00979D.svg?logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Driver: BTS7960 43A](https://img.shields.io/badge/Motor%20Driver-BTS7960%2043A%20H--Bridge-red.svg)]()

@@ -28,6 +28,6 @@
 | `5` | Select, install, and bench-verify **obstruction sensor** and confirm active output polarity (`OBSTRUCT_ACTIVE_LEVEL`) | [`WIRING.md`](WIRING.md#6-obstruction-sensor-a0) |
 | `6` | Measure **ACP thickness and actual arm mass**; size rear **counterweight** | [`DESIGN_METHODOLOGY.md`](DESIGN_METHODOLOGY.md#3-mechanical-design-notes) |
 | `7` | Decide mechanical drive arrangement (direct crank, 4-bar linkage, or `4–6:1` chain/belt reduction) | [`DESIGN_METHODOLOGY.md`](DESIGN_METHODOLOGY.md#3-mechanical-design-notes) |
-| `8` | Specify **battery capacity (Ah)**, charging / UPS, low-voltage cutoff, and power-loss manual release | [`BILL_OF_MATERIALS.md`](BILL_OF_MATERIALS.md) |
+| `8` | Confirm battery charging / UPS, low-voltage cutoff, and physical manual arm release (battery confirmed as `12 V 7Ah` SLA) | [`BILL_OF_MATERIALS.md`](BILL_OF_MATERIALS.md) |
 | `9` | Verify all `5 V`-rail hardware (**Nano, RC522, LEDs, buzzer, sensors**) survived the earlier LM2596 overvoltage incident | [`CHANGELOG.md`](CHANGELOG.md#incident-bts7960-module-damaged) |
 | `10` | Execute and record results for all **13 cases in the Functional Test Matrix** | [`COMMISSIONING_AND_TESTING.md`](COMMISSIONING_AND_TESTING.md#5-functional-test-matrix-to-be-completed-by-owner) |
